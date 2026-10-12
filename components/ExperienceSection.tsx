@@ -8,8 +8,8 @@ const timelineEntries: TimelineEntry[] = [
   {
     icon: GraduationCap,
     title: "Graduate Teaching Assistant",
-    subtitle: "NYU Stern · Sep 2025 – Present",
-    logo: "https://www.stagecoachimprov.com/wordpress/wp-content/uploads/2018/02/nyu_300x300.png",
+    subtitle: "NYU Stern · Sep 2025 – May 2026",
+    logo: "/stern.jpeg",
     description:
       "Supporting graduate and undergraduate coursework at NYU Stern School of Business. Mentoring students through complex information systems concepts and data analysis, and providing feedback on assignments using tools like Excel, R, and Python.",
     items: [
@@ -21,38 +21,46 @@ const timelineEntries: TimelineEntry[] = [
   },
   {
     icon: Bot,
-    title: "AI Product Manager",
+    title: "AI Product Engineer",
     subtitle: "Sentari · Jun 2025 – Aug 2025",
     logo: "/sentari.jpeg",
     description:
-      "Led product strategy and launch for an AI voice journaling app that analyzes emotional signals and generates reflective prompts to support mental well-being.",
+      "Built and deployed a production AI voice-journaling system integrating speech-to-text, LLM reasoning, emotion classification, and personalized responses.",
     items: [
-      "Led launch of an AI voice journaling product (web app) that analyzes emotional signals from voice entries and generates reflective prompts to support mental well-being",
-      "Conducted user research & competitive analysis across platforms to identify feature gaps & inform product strategy",
-      "Proposed & led development of an Emotion Calendar to visualize trends & improve user experience & engagement",
-      "Authored PRDs and defined product requirements, feature specifications, and acceptance criteria for AI journaling capabilities including emotion tracking and adaptive prompts",
-      "Defined emotion-aware prompt logic to ensure supportive, non-triggering AI responses across emotional states",
-      "Collaborated cross-functionally with engineering and design on SDLC sprint planning and feature prioritization",
-      "Scaled early product validation to ~500 users through community-driven recruitment, gathering usability feedback and insights for data-driven product improvements",
-      "Tracked product performance metrics (trial-to-subscription conversion & user retention) to guide feature iteration",
+      "Built & deployed a production AI voice-journaling system integrating speech-to-text, LLM reasoning, emotion classification & personalized responses",
+      "Designed memory-aware agentic workflows for emotion analysis, summarization & adaptive prompting, incorporating safety logic for emotionally sensitive interactions",
+      "Owned product development from user research & PRDs to feature specifications, technical implementation & launch, collaborating with engineering and design teams",
+      "Proposed & led development of an Emotion Calendar to visualize emotional trends, translating user insights into product requirements and AI-powered features",
+      "Implemented AI evaluation frameworks & feedback loops to improve response reliability, leveraging usability feedback and product metrics across 500+ users to guide iteration",
     ],
   },
   {
     icon: Briefcase,
     title: "Software Engineer",
-    subtitle: "Infosys · Jul 2022 – Jul 2024",
+    subtitle: "Infosys · Aug 2022 – Jul 2024",
     logo: "https://static.vecteezy.com/system/resources/previews/020/336/451/non_2x/infosys-logo-infosys-icon-free-free-vector.jpg",
     description:
-      "Built and owned enterprise-grade systems at Infosys, delivering scalable full-stack solutions used by 1,000+ users across finance and document management workflows.",
+      "Designed and owned enterprise-grade systems at Infosys, delivering scalable full-stack solutions used by 1,000+ users across finance and document management workflows.",
     items: [
-      "Owned system architecture for SAP-based enterprise application used by 1,000+ users",
-      "Scoped end-to-end document ingestion pipeline (UI5 → REST APIs → validation → backend microservices), handling file uploads, schema validation, and failure recovery ensuring full SDLC scalability, modularity, and maintainability",
-      "Facilitated code migration utilizing flag-backed changes towards 0 downtime & 70% performance improvements",
-      "Integrated across the CI/CD lifecycle, supporting rapid iteration, testing, and deployment of production AI services",
-      "Optimized RESTful APIs for document ingestion and validation, reducing processing latency by 30%",
-      "Developed role-based access control (RBAC) and workflow validation logic for a finance approval system, improving authorization correctness, auditability, and data integrity",
-      "Utilized version control promoting collaborative development, release management, and production debugging",
-      "Led frontend–backend integration and production debugging, resolving API mismatches, reducing bugs by 40%",
+      "Designed and owned system architecture for a web-based enterprise application used by 1,000+ users, improving operational efficiency across internal finance workflows",
+      "Built an end-to-end document ingestion pipeline (TypeScript UI → REST APIs → JSON/XML data validation → microservices), for scalable and reliable data processing",
+      "Optimized RESTful APIs and backend services, reducing document processing latency by 30%",
+      "Implemented role-based access control (RBAC) and workflow validation logic, strengthening authorization controls and data integrity across enterprise workflows",
+      "Led frontend-backend integration and production debugging, resolving API mismatches and reducing issues by 40%",
+      "Facilitated feature-flag based system migration through CI/CD pipelines, enabling zero-downtime deployment & improving performance by 50%",
+    ],
+  },
+  {
+    icon: Briefcase,
+    title: "Software Engineer Intern",
+    subtitle: "Infosys · Jun 2021 – May 2022",
+    logo: "https://static.vecteezy.com/system/resources/previews/020/336/451/non_2x/infosys-logo-infosys-icon-free-free-vector.jpg",
+    description:
+      "Developed frontend components and integrated REST APIs for enterprise finance workflows in a remote Agile setting.",
+    items: [
+      "Developed Angular & JavaScript frontend components for enterprise finance workflows, improving usability & interaction",
+      "Integrated REST APIs with Spring Boot services, building dynamic forms with input validation & data handling",
+      "Debugged UI/API integration issues & contributed to feature development, testing, & deployment in an Agile setting",
     ],
   },
 ]

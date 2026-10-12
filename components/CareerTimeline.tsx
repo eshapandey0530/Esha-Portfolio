@@ -37,7 +37,7 @@ const milestones: Milestone[] = [
   },
   {
     year: "Jun – Aug 2025",
-    title: "AI Product Manager",
+    title: "AI Product Engineer",
     subtitle: "Summer 2025",
     impact: "Applied product and engineering skills in a real-world setting.",
     type: "work",
