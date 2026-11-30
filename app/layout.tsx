@@ -32,9 +32,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Esha Pandey | Software Engineer & AI Engineer",
     description:
-      "Software Engineer | AI Engineer | NYU Graduate",
+      "3+ YOE | Software Engineer | AI Engineer | NYU Graduate",
     url: "https://esha.onrender.com/",
-    siteName: "Esha Pandey Portfolio",
+    siteName: "Esha Pandey",
     images: [
       {
         url: "/preview.jpg",
