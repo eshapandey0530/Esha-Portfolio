@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: "Esha Pandey | Software Engineer & AI Engineer",
     description:
       "Building production AI systems, LLM agents, and scalable software.",
-    images: ["/preview.png"],
+    images: ["/preview.jpg"],
   },
 };
 
